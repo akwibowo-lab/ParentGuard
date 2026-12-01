@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Offline - ParentGuard</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #FAFAF9;
+            --surface: #FFFFFF;
+            --border: #E7E5E4;
+            --text: #1C1917;
+            --muted: #57534E;
+            --accent: #08795A;
+            --accent-hover: #066349;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0C0A09;
+                --surface: #1C1917;
+                --border: #292524;
+                --text: #FAFAF9;
+                --muted: #A8A29E;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: max(1.5rem, env(safe-area-inset-top)) 1.25rem max(1.5rem, env(safe-area-inset-bottom));
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', system-ui, sans-serif;
+        }
+        main {
+            width: 100%;
+            max-width: 24rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem 1.5rem;
+            text-align: center;
+        }
+        .mark {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 1.25rem;
+            border-radius: 14px;
+            background: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        h1 {
+            margin: 0 0 0.5rem;
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        p {
+            margin: 0 0 1.5rem;
+            font-size: 0.9375rem;
+            line-height: 1.55;
+            color: var(--muted);
+        }
+        button {
+            width: 100%;
+            min-height: 44px;
+            padding: 0 1.25rem;
+            border: none;
+            border-radius: 10px;
+            background: var(--accent);
+            color: #FFFFFF;
+            font-size: 0.9375rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        button:hover { background: var(--accent-hover); }
+        button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="mark" aria-hidden="true">
+            <svg width="32" height="36" viewBox="0 0 48 56" fill="none">
+                <path fill="#FFFFFF" fill-rule="evenodd" clip-rule="evenodd"
+                      d="M24 3.5C29 6.2 36 8 42 8.6V27C42 38.8 34.8 47.6 24 52.5C13.2 47.6 6 38.8 6 27V8.6C12 8 19 6.2 24 3.5ZM24 18.5a6 6 0 0 0 -3 11.2L19.8 38h8.4l-1.2 -8.3a6 6 0 0 0 -3 -11.2Z"/>
+            </svg>
+        </div>
+        <h1>Koneksi Internet Terputus</h1>
+        <p>ParentGuard memerlukan koneksi internet untuk menyinkronkan status perangkat dan pesan. Periksa jaringan lalu coba lagi.</p>
+        <button type="button" onclick="window.location.reload()">Muat Ulang</button>
+    </main>
+</body>
+</html>

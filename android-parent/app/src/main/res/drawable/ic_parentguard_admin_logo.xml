@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <!-- Ubin hijau hutan (#0B3B2A) sudut membulat -->
+    <path
+        android:fillColor="#0B3B2A"
+        android:pathData="M14,0L42,0A14,14 0 0,1 56,14L56,42A14,14 0 0,1 42,56L14,56A14,14 0 0,1 0,42L0,14A14,14 0 0,1 14,0Z" />
+    <!-- Perisai mint (#3DDC97) berlubang kunci -->
+    <group
+        android:translateX="8.3"
+        android:translateY="5"
+        android:scaleX="0.82"
+        android:scaleY="0.82">
+        <path
+            android:fillColor="#3DDC97"
+            android:fillType="evenOdd"
+            android:pathData="M24,3.5C29,6.2 36,8 42,8.6V27C42,38.8 34.8,47.6 24,52.5C13.2,47.6 6,38.8 6,27V8.6C12,8 19,6.2 24,3.5ZM24,18.5a6,6 0 0,0 -3,11.2L19.8,38h8.4l-1.2,-8.3a6,6 0 0,0 -3,-11.2Z" />
+    </group>
+</vector>

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ParentGuard</string>
+    <string name="brand_prefix">Parent</string>
+    <string name="brand_suffix">Guard</string>
+    <string name="cd_brand_logo">Logo ParentGuard</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_logout">Keluar dari panel orang tua</string>
+    <string name="cd_lock_icon">Ikon kunci</string>
+    <string name="cd_backspace">Hapus digit</string>
+    <string name="cd_submit_pin">Konfirmasi PIN</string>
+
+    <!-- Beranda anak -->
+    <string name="home_pill_active">Perlindungan aktif</string>
+    <string name="home_pill_inactive">Setup belum selesai</string>
+    <string name="home_title_active">HP ini dikelola\noleh orang tua</string>
+    <string name="home_title_inactive">Perangkat belum\ndikelola penuh</string>
+    <string name="home_subtitle_active">Beberapa aplikasi dan pengaturan dibatasi agar HP tetap aman.</string>
+    <string name="home_subtitle_inactive">Minta orang tua menyelesaikan aktivasi Device Owner agar perlindungan berjalan.</string>
+    <string name="home_row_protection">Perlindungan</string>
+    <string name="home_status_active">Aktif</string>
+    <string name="home_status_inactive">Belum aktif</string>
+    <string name="home_row_locked_apps">Aplikasi terkunci</string>
+    <string name="home_btn_parent_settings">Pengaturan orang tua</string>
+    <string name="home_caption_parent_only">Hanya untuk orang tua. Butuh PIN.</string>
+
+    <!-- PIN Login -->
+    <string name="pin_login_title">Masukkan PIN</string>
+    <string name="pin_login_subtitle">Khusus orang tua</string>
+    <string name="pin_login_note">Salah 5 kali akan mengunci sementara.\nSetiap percobaan salah dicatat.</string>
+    <string name="pin_login_invalid">PIN tidak sesuai. Coba lagi.</string>
+    <string name="pin_login_empty">Masukkan PIN terlebih dahulu.</string>
+    <string name="pin_locked_title">PIN dikunci sementara</string>
+    <string name="pin_locked_subtitle">Terlalu banyak percobaan yang salah</string>
+    <string name="pin_locked_retry_label">Coba lagi dalam</string>
+    <string name="pin_locked_countdown_format">%1$02d:%2$02d</string>
+
+    <!-- Setup / Ubah PIN -->
+    <string name="pin_setup_title_step1">Buat PIN orang tua</string>
+    <string name="pin_setup_subtitle_step1">Langkah 1 dari 4 · PIN asli, 7 digit</string>
+    <string name="pin_setup_tip_step1">Hindari tanggal lahir dan angka berurutan.\nLayar masuk hanya menampilkan 6 titik.\nPIN umpan dibuat di langkah 3.</string>
+    <string name="pin_setup_title_step2">Konfirmasi PIN asli</string>
+    <string name="pin_setup_subtitle_step2">Langkah 2 dari 4 · Ulangi PIN asli, 7 digit</string>
+    <string name="pin_setup_tip_step2">Masukkan kembali 7 digit PIN asli yang sama untuk memastikan tidak salah ketik.</string>
+    <string name="pin_setup_title_step3">Buat PIN umpan</string>
+    <string name="pin_setup_subtitle_step3">Langkah 3 dari 4 · PIN umpan, 6 digit</string>
+    <string name="pin_setup_tip_step3">PIN umpan membuka dashboard tiruan tanpa mengubah pengaturan perangkat.</string>
+    <string name="pin_setup_title_step4">Konfirmasi PIN umpan</string>
+    <string name="pin_setup_subtitle_step4">Langkah 4 dari 4 · Ulangi PIN umpan, 6 digit</string>
+    <string name="pin_setup_tip_step4">PIN umpan harus berbeda dari PIN asli agar mode umpan tetap aman.</string>
+    <string name="pin_setup_err_length_7">PIN asli harus tepat 7 digit.</string>
+    <string name="pin_setup_err_length_6">PIN umpan harus tepat 6 digit.</string>
+    <string name="pin_setup_err_mismatch_real">Konfirmasi PIN asli tidak cocok.</string>
+    <string name="pin_setup_err_mismatch_decoy">Konfirmasi PIN umpan tidak cocok.</string>
+    <string name="pin_setup_err_same_as_real">PIN umpan harus berbeda dari PIN asli.</string>
+    <string name="pin_setup_success">PIN berhasil disimpan dengan aman.</string>
+    <string name="pin_change_success">PIN berhasil diperbarui.</string>
+    <string name="pin_change_decoy_notice">Perubahan PIN diproses untuk sesi ini.</string>
+
+    <!-- Dashboard Orang Tua -->
+    <string name="dashboard_title">Panel orang tua</string>
+    <string name="dashboard_subtitle_owner">ParentGuard · Device Owner</string>
+    <string name="dashboard_subtitle_pending">ParentGuard · Menunggu Setup</string>
+    <string name="dashboard_hero_title_active">Perlindungan aktif</string>
+    <string name="dashboard_hero_desc_active">Device Owner aktif di HP ini</string>
+    <string name="dashboard_hero_title_pending">Setup belum lengkap</string>
+    <string name="dashboard_hero_desc_pending">Aktifkan Device Owner untuk perlindungan penuh</string>
+    <string name="dashboard_metric_locked">App terkunci</string>
+    <string name="dashboard_metric_dns">Filter DNS</string>
+    <string name="dashboard_metric_failed_pin">PIN salah</string>
+    <string name="dashboard_dns_auto">Otomatis</string>
+    <string name="dashboard_dns_active">Aktif</string>
+
+    <string name="dashboard_actions_title">Aksi perangkat</string>
+    <string name="dashboard_btn_lock_now">Kunci layar sekarang</string>
+    <string name="dashboard_btn_reapply">Terapkan ulang kebijakan</string>
+    <string name="dashboard_btn_usb_unlock">Buka kunci Opsi Pengembang (ADB)</string>
+    <string name="dashboard_btn_usb_lock">Kunci Opsi Pengembang (ADB)</string>
+    <string name="dashboard_toast_usb_unlocked">Opsi Pengembang dibuka. Silakan aktifkan Debugging USB di Pengaturan HP.</string>
+    <string name="dashboard_toast_usb_locked">Opsi Pengembang dan USB Debugging dikunci.</string>
+    <string name="dashboard_btn_accounts_unlock">Buka Kunci Akun Google (Setup)</string>
+    <string name="dashboard_btn_accounts_lock">Kunci Akun Google</string>
+    <string name="dashboard_toast_accounts_unlocked">Kunci akun Google dibuka sementara. Silakan login akun Google anak, lalu kunci kembali.</string>
+    <string name="dashboard_toast_accounts_locked">Akun Google dikunci kembali.</string>
+    <string name="dashboard_actions_caption">Kebijakan juga dipulihkan otomatis setiap HP dinyalakan.</string>
+    <string name="dashboard_toast_locked_now">Perangkat berhasil dikunci</string>
+    <string name="dashboard_toast_reapplied">Kebijakan proteksi telah diterapkan</string>
+
+    <string name="dashboard_app_lock_title">Kunci aplikasi</string>
+    <string name="dashboard_app_lock_count_chip">%d dikunci</string>
+    <string name="dashboard_app_lock_empty_title">Belum ada aplikasi yang dikunci</string>
+    <string name="dashboard_app_lock_empty_desc">Pilih aplikasi yang perlu dibatasi.</string>
+    <string name="dashboard_btn_pick_apps">Pilih dari daftar aplikasi</string>
+    <string name="dashboard_label_manual_pkg">Atau masukkan nama aplikasi / paket</string>
+    <string name="dashboard_hint_manual_pkg">YouTube atau com.google.android.youtube</string>
+    <string name="dashboard_btn_add_pkg">Tambah</string>
+    <string name="dashboard_btn_unlock_pkg">Buka</string>
+    <string name="dashboard_toast_pkg_locked">Aplikasi %s dikunci</string>
+    <string name="dashboard_toast_pkg_unlocked">Kunci %s dibuka</string>
+    <string name="dashboard_toast_pkg_fail">Gagal mengunci %s</string>
+    <string name="dashboard_toast_pkg_empty">Masukkan nama aplikasi atau nama paket</string>
+
+    <string name="dashboard_pin_security_title">Keamanan PIN</string>
+    <string name="dashboard_pin_failed_label">Percobaan PIN salah</string>
+    <string name="dashboard_btn_reset_history">Reset riwayat</string>
+    <string name="dashboard_btn_change_pin">Ubah PIN</string>
+    <string name="dashboard_toast_pin_reset">Riwayat percobaan salah direset</string>
+
+    <string name="dashboard_theme_title">Tampilan</string>
+    <string name="dashboard_theme_desc">Pilih tema warna untuk semua layar aplikasi.</string>
+    <string name="dashboard_theme_system">Ikuti sistem</string>
+    <string name="dashboard_theme_light">Terang</string>
+    <string name="dashboard_theme_dark">Gelap</string>
+
+    <string name="dashboard_cloud_title">ParentGuard\nCloud</string>
+    <string name="dashboard_cloud_status_connected">Terhubung</string>
+    <string name="dashboard_cloud_status_disconnected">Belum\nterhubung</string>
+    <string name="dashboard_cloud_desc">Hubungkan agar perintah jarak jauh dan laporan pemakaian berjalan.</string>
+    <string name="dashboard_cloud_last_sync_label">Terakhir sinkron</string>
+    <string name="dashboard_cloud_last_sync_never">Belum pernah sinkron</string>
+    <string name="dashboard_cloud_url_label">URL server (cadangan manual)</string>
+    <string name="dashboard_cloud_url_hint">https://domain-anda.com/api</string>
+    <string name="dashboard_cloud_btn_scan_qr">Pindai QR</string>
+    <string name="dashboard_cloud_token_label">Kode pairing manual (cadangan)</string>
+    <string name="dashboard_cloud_token_hint">Contoh: ABCD-EFGH-JKLM</string>
+    <string name="dashboard_cloud_btn_save">Hubungkan dengan kode</string>
+    <string name="dashboard_cloud_btn_test_connection">Tes koneksi</string>
+    <string name="dashboard_cloud_testing_connection">Menguji koneksi ke server…</string>
+    <string name="dashboard_cloud_btn_test_alert">Kirim uji alert (PIN Lockout)</string>
+    <string name="dashboard_toast_token_empty">Kode pairing tidak boleh kosong</string>
+    <string name="dashboard_toast_connecting">Menghubungkan ke server…</string>
+    <string name="dashboard_toast_connected">HP anak berhasil terhubung ke server</string>
+    <string name="dashboard_toast_connect_failed">Gagal terhubung. Periksa kode pairing atau jaringan.</string>
+    <string name="dashboard_toast_alert_sending">Mengirim uji coba alert…</string>
+    <string name="dashboard_toast_alert_sent">Alert PIN Lockout dikirim ke orang tua</string>
+    <string name="dashboard_toast_alert_failed">Gagal mengirim alert. Pastikan perangkat terhubung.</string>
+
+    <!-- Pilih Aplikasi -->
+    <string name="picker_title">Kunci aplikasi</string>
+    <string name="picker_subtitle">Aplikasi terkunci tidak bisa dibuka di HP anak.</string>
+    <string name="picker_search_hint">Cari aplikasi</string>
+    <string name="picker_filter_all">Semua</string>
+    <string name="picker_filter_locked">Dikunci · %d</string>
+    <string name="picker_btn_apply">Terapkan kunci (%d)</string>
+    <string name="picker_caption_apply">Perubahan berlaku langsung di HP anak.</string>
+    <string name="picker_empty_search">Tidak ada aplikasi yang cocok.</string>
+    <string name="picker_toast_applied">Pengaturan kunci aplikasi diperbarui</string>
+
+    <!-- Pemindai QR Pairing -->
+    <string name="qr_scan_title">Pindai QR Pairing</string>
+
+    <!-- Chat Anak -->
+    <string name="home_btn_chat">Chat dengan orang tua</string>
+    <string name="chat_title">Orang tua</string>
+    <string name="chat_subtitle_transparency">Pesan dibaca orang tua</string>
+    <string name="chat_empty_hint">Belum ada pesan dalam 30 hari terakhir. Ketuk tombol cepat atau tulis pesan di bawah.</string>
+    <string name="chat_chip_arrived">Aku sudah sampai</string>
+    <string name="chat_chip_pickup">Jemput aku</string>
+    <string name="chat_chip_time_request">Minta tambah waktu</string>
+    <string name="chat_input_hint">Tulis pesan</string>
+    <string name="chat_footer_note">Teks saja. Jangan kirim PIN atau kata sandi. Siapa pun yang memegang HP ini bisa membaca chat.</string>
+    <string name="cd_send_chat">Kirim pesan</string>
+    <string name="qr_scan_btn_back">Kembali</string>
+    <string name="qr_scan_hint">Arahkan kamera ke kode QR di halaman Hubungkan HP pada dashboard web.</string>
+    <string name="qr_scan_connecting">Menghubungkan perangkat ke server…</string>
+    <string name="qr_scan_btn_manual">Masukkan kode secara manual</string>
+    <string name="qr_scan_permission_denied">Izin kamera ditolak. Gunakan input kode manual sebagai cadangan.</string>
+    <string name="qr_scan_camera_error">Kamera tidak dapat dibuka. Gunakan input kode manual.</string>
+</resources>

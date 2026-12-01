@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pg_bg">#0B1014</color>
+    <color name="pg_surface">#131A20</color>
+    <color name="pg_ink">#EAF0F5</color>
+    <color name="pg_muted">#9AA7B4</color>
+    <color name="pg_line">#222D36</color>
+    <color name="pg_accent">#3DD9A4</color>
+    <color name="pg_accent_soft">#0F2B23</color>
+    <color name="pg_on_accent">#04231A</color>
+    <color name="pg_danger">#FF9A92</color>
+    <color name="pg_danger_soft">#2D1816</color>
+    <color name="pg_dot">#3A4753</color>
+    <color name="pg_key_bg">#1A232B</color>
+    <color name="pg_warn">#FEC84B</color>
+    <color name="pg_warn_soft">#2E2410</color>
+
+    <color name="pg_on_accent_tile">#2404231A</color>
+    <color name="pg_on_accent_muted">#F204231A</color>
+</resources>

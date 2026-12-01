@@ -1,0 +1,43 @@
+# Secrets & Credentials (ATURAN: Jangan pernah commit rahasia)
+google-services.json
+firebase-service-account.json
+*.env
+*.env.*
+!.env.example
+*.keystore
+*.jks
+*.key
+*.pem
+*.p12
+
+# Android Build & IDE
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+capture/
+
+# Backup folders
+backend_existing/
+backend_old/
+False
+
+# Laravel & Backend
+backend/vendor/
+backend/node_modules/
+backend/public/storage
+backend/public/hot
+backend/storage/*.key
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/.phpunit.result.cache
+backend/database/*.sqlite
+backend/database/*.sqlite-journal

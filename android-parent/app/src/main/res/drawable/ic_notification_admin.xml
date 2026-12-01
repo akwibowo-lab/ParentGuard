@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Ikon notifikasi monokrom: perisai berlubang kunci -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,2C14.8,3.5 18.2,4.5 21,4.8V13.2C21,18.4 17.5,22.2 12,24C6.5,22.2 3,18.4 3,13.2V4.8C5.8,4.5 9.2,3.5 12,2ZM12,8.8a2.7,2.7 0 0,0 -1.35,5.04L10.1,17.6h3.8l-0.55,-3.76a2.7,2.7 0 0,0 -1.35,-5.04Z" />
+</vector>
