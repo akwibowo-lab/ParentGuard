@@ -1,10 +1,16 @@
 # ParentGuard
 
+<p align="center"><img src="docs/images/parentguard-featured.png" alt="ParentGuard: parental control for Android, on your own server" width="100%"></p>
+
 [Bahasa Indonesia](README.id.md)
 
 ParentGuard is a self-hosted parental control system for Android. It runs on the child's phone as a **Device Owner** (Android Enterprise), so the child cannot uninstall it or switch it off from Settings. Parents manage the phone from a web dashboard or a separate Android app.
 
 The app stays visible on the child's phone. Its icon is always in the launcher, and it shows a status screen saying the device is managed by a parent. Location tracking always shows a notification. ParentGuard does not read messages, log keystrokes, or record the screen, camera, or microphone.
+
+## Screenshots
+
+<p align="center"><img src="docs/images/parentguard-screens.png" alt="ParentGuard screens: parent app home, app time limit, School Time, safe zones, child device status, and parent PIN" width="100%"></p>
 
 ## Components
 

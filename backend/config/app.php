@@ -55,7 +55,7 @@ return [
     'url' => env('APP_URL', 'http://localhost'),
 
     // Link "Open source" di footer dashboard. Fork dapat mengarahkannya ke repo sendiri.
-    'source_url' => env('APP_SOURCE_URL', 'https://github.com/akwibowo-lab/parentguard-core'),
+    'source_url' => env('APP_SOURCE_URL', 'https://github.com/akwibowo-lab/ParentGuard'),
 
     /*
     |--------------------------------------------------------------------------

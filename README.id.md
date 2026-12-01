@@ -1,10 +1,16 @@
 # ParentGuard
 
+<p align="center"><img src="docs/images/parentguard-featured.png" alt="ParentGuard: kontrol orang tua untuk Android, di server sendiri" width="100%"></p>
+
 [English](README.md)
 
 ParentGuard adalah sistem kontrol orang tua untuk Android yang Anda pasang di server sendiri. Aplikasi di HP anak berjalan sebagai **Device Owner** (Android Enterprise), sehingga anak tidak bisa menghapus atau mematikannya dari Pengaturan. Orang tua mengelola HP lewat dashboard web atau aplikasi Android terpisah.
 
 Aplikasi ini tetap terlihat di HP anak. Ikonnya selalu ada di launcher, dan ada layar status yang memberi tahu bahwa perangkat dikelola orang tua. Pelacakan lokasi selalu menampilkan notifikasi. ParentGuard tidak membaca pesan, tidak merekam ketikan, dan tidak merekam layar, kamera, atau mikrofon.
+
+## Tampilan
+
+<p align="center"><img src="docs/images/parentguard-screens.png" alt="Tampilan ParentGuard: beranda orang tua, batas waktu aplikasi, School Time, zona aman, status HP anak, dan PIN orang tua" width="100%"></p>
 
 ## Komponen
 
